@@ -1,71 +1,47 @@
-<div align="center">
-  <h2><span style="color:#C97B98;">Tiara Salsabila</span></h2>
-  <p><strong>Informatics Undergraduate · Aspiring UX Researcher</strong></p>
+\<div align="center">
 
-  <p>
-    <a href="#about">About</a> ·
-    <a href="#areas-of-interest">Areas of Interest</a> ·
-    <a href="#academic-projects">Academic Projects</a>
-  </p>
-</div>
+\<h2>\<span style="color:#D98BA6;">Tiara Salsabila\</span>\</h2>
 
----
+\<p> \<strong>Informatics Undergraduate · Aspiring UX Researcher\</strong> \</p>
 
-<h3 align="center"><span style="color:#C97B98;">About</span></h3>
+\<p> \<a href="#about">About\</a> · \<a href="#ux-research">UX Research\</a> · \<a href="#academic-projects">Academic Projects\</a> \</p>
 
-<p align="center">
-  Informatics undergraduate at <strong>UIN Siber Syekh Nurjati Cirebon (UINSSC)</strong>
-  with a strong interest in <strong>UX Research and usability</strong>.
-</p>
-
-<p align="center">
-  I am interested in understanding how users interact with digital products,
-  identifying usability challenges, and exploring ways to create clearer
-  and more intuitive user experiences.
-</p>
-
-<p align="center">
-  My interests include <strong>user observation, usability testing, user behavior,
-  user flows, and accessibility</strong>.
-</p>
+\</div>
 
 ---
 
-<h3 align="center"><span style="color:#C97B98;">Areas of Interest</span></h3>
+\<h3>\<span style="color:#D98BA6;">About\</span>\</h3>
 
-<table align="center">
-  <tr>
-    <td align="center"><strong>UX Research</strong></td>
-    <td align="center"><strong>Usability</strong></td>
-    <td align="center"><strong>User Behavior</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>User Observation</strong></td>
-    <td align="center"><strong>User Flows</strong></td>
-    <td align="center"><strong>Accessibility</strong></td>
-  </tr>
-</table>
+I am an **Informatics undergraduate at UIN Siber Syekh Nurjati Cirebon (UINSSC)** with an interest in **UX Research and usability**.
+
+I am interested in understanding how users interact with digital products, observing where they experience confusion or difficulty, and identifying opportunities to improve their experience.
+
+My interests include **user observation, usability testing, user behavior, user flows, and accessibility**.
 
 ---
 
-<h3 align="center"><span style="color:#C97B98;">Academic Projects</span></h3>
+\<h3>\<span style="color:#D98BA6;">UX Research\</span>\</h3>
 
-<p align="center">
-  Academic projects related to <strong>UX, usability, user interaction,
-  and web-based applications</strong>, with a focus on understanding
-  user needs and identifying areas for improvement.
-</p>
-
----
-
-<h3 align="center"><span style="color:#C97B98;">Focus</span></h3>
-
-<p align="center">
-  <strong>UX Research · Usability · User Observation · User Behavior · User Flows · Accessibility</strong>
-</p>
+| Area                 | Interest                                                                                              |
+| -------------------- | ----------------------------------------------------------------------------------------------------- |
+| **User Observation** | Observing how users interact with digital products and identifying points of confusion or difficulty. |
+| **Usability**        | Understanding how easily users can complete tasks and identifying areas for improvement.              |
+| **User Behavior**    | Exploring how users respond to features, interfaces, and different stages of interaction.             |
+| **User Flows**       | Understanding how users navigate through a product to accomplish their goals.                         |
+| **Accessibility**    | Considering how digital products can provide a more inclusive experience.                             |
 
 ---
 
-<p align="center">
-  <span style="color:#C97B98;">Exploring digital products from the user's perspective.</span>
-</p>
+\<h3>\<span style="color:#D98BA6;">Academic Projects\</span>\</h3>
+
+Academic projects related to **UX, usability, user interaction, and web-based applications**, with a focus on understanding users and identifying areas for improvement.
+
+---
+
+\<div align="center">
+
+\<p>
+\<span style="color:#D98BA6;">\<strong>UX Research · Usability · User Observation · User Behavior · User Flows · Accessibility\</strong>\</span>
+\</p>
+
+\</div>
