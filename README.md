@@ -32,11 +32,11 @@ Alongside UX, I implement web pages and forms using **HTML, CSS, and JavaScript*
 ### Technical Stack & Tools
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-f8bbd0?style=flat-square&logo=html5&logoColor=5a2338" />
-  <img src="https://img.shields.io/badge/CSS3-ffd6e7?style=flat-square&logo=css3&logoColor=5a2338" />
+  <img src="https://img.shields.io/badge/HTML-f8bbd0?style=flat-square&logo=html5&logoColor=5a2338" />
+  <img src="https://img.shields.io/badge/PHP-ffd6e7?style=flat-square&logo=css3&logoColor=5a2338" />
   <img src="https://img.shields.io/badge/JavaScript-fff0f5?style=flat-square&logo=javascript&logoColor=5a2338" />
-  <img src="https://img.shields.io/badge/Git-f8bbd0?style=flat-square&logo=git&logoColor=5a2338" />
-  <img src="https://img.shields.io/badge/GitHub-ffd6e7?style=flat-square&logo=github&logoColor=5a2338" />
+  <img src="https://img.shields.io/badge/Python-f8bbd0?style=flat-square&logo=git&logoColor=5a2338" />
+  <img src="https://img.shields.io/badge/TypeScript-ffd6e7?style=flat-square&logo=github&logoColor=5a2338" />
 </p>
 
 ---
