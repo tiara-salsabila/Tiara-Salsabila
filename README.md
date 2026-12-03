@@ -1,28 +1,63 @@
-### Tentang
+\<div align="center">
+&#x20; \<h2>\<span style="color:#C97B98;">Tiara Salsabila\</span>\</h2>
+&#x20; \<p>\<strong>Informatics Undergraduate · Aspiring UX Researcher\</strong>\</p>
+&#x20; \<p>
+&#x20;   \<a href="#about">About\</a> ·
+&#x20;   \<a href="#areas-of-interest">Areas of Interest\</a> ·
+&#x20;   \<a href="#academic-projects">Academic Projects\</a>
+&#x20; \</p>
+\</div>
 
-Saya adalah **mahasiswa Informatika di UIN Siber Syekh Nurjati Cirebon (UINSSC)** yang memiliki ketertarikan kuat pada **UX Research dan usability**.
+---
 
-Saya tertarik memahami bagaimana pengguna berinteraksi dengan produk digital, mengidentifikasi kendala yang mereka alami saat menggunakan suatu produk, serta mencari cara untuk menciptakan pengalaman pengguna yang lebih jelas dan mudah dipahami.
+\<h3 align="center">\<span style="color:#C97B98;">About\</span>\</h3>
 
-Saya secara khusus tertarik pada **observasi pengguna, pengujian usability, perilaku pengguna, alur pengguna, dan aksesibilitas**.
+\<p align="center">   Informatics undergraduate at \<strong>UIN Siber Syekh Nurjati Cirebon (UINSSC)\</strong>   with a strong interest in \<strong>UX Research and usability\</strong>. \</p>
 
-Melalui proyek-proyek akademik, saya telah mempelajari hubungan antara **pengguna, teknologi, dan antarmuka digital**, dengan fokus pada memahami kebutuhan pengguna dan menemukan bagian yang masih dapat diperbaiki.
+\<p align="center">   I am interested in understanding how users interact with digital products,   identifying usability challenges, and exploring ways to create clearer   and more intuitive user experiences. \</p>
 
-### Bidang yang Diminati
+\<p align="center">
+&#x20; My interests include \<strong>user observation, usability testing, user behavior,
+&#x20; user flows, and accessibility\</strong>.
+\</p>
 
-**UX Research**  
-Observasi pengguna, evaluasi usability, perilaku pengguna, dan pemahaman terhadap kebutuhan pengguna.
+---
 
-**Usability & User Flows**  
-Mengidentifikasi bagian yang membingungkan serta memahami bagaimana pengguna berpindah dari satu langkah ke langkah lainnya untuk mencapai tujuannya.
+\<h3 align="center">\<span style="color:#C97B98;">Areas of Interest\</span>\</h3>
 
-**Accessibility**  
-Memperhatikan pengalaman yang inklusif dan mudah digunakan ketika mengevaluasi produk digital.
+\<table align="center">
+&#x20; \<tr>
+&#x20;   \<td align="center">\<strong>UX Research\</strong>\</td>
+&#x20;   \<td align="center">\<strong>Usability\</strong>\</td>
+&#x20;   \<td align="center">\<strong>User Behavior\</strong>\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td align="center">\<strong>User Observation\</strong>\</td>
+&#x20;   \<td align="center">\<strong>User Flows\</strong>\</td>
+&#x20;   \<td align="center">\<strong>Accessibility\</strong>\</td>
+&#x20; \</tr>
+\</table>
 
-### Proyek Akademik
+---
 
-Kegiatan akademik saya mencakup proyek yang berkaitan dengan **UX, usability, interaksi pengguna, dan aplikasi berbasis web**, yang memberi kesempatan untuk mempelajari bagaimana produk digital dapat dievaluasi dan dikembangkan dari sudut pandang pengguna.
+\<h3 align="center">\<span style="color:#C97B98;">Academic Projects\</span>\</h3>
 
-### Fokus
+\<p align="center">
+&#x20; Academic projects related to \<strong>UX, usability, user interaction,
+&#x20; and web-based applications\</strong>, with a focus on understanding
+&#x20; user needs and identifying areas for improvement.
+\</p>
 
-**UX Research · Usability · User Behavior · User Flows · Accessibility**
+---
+
+\<h3 align="center">\<span style="color:#C97B98;">Focus\</span>\</h3>
+
+\<p align="center">
+&#x20; \<strong>UX Research · Usability · User Observation · User Behavior · User Flows · Accessibility\</strong>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<span style="color:#C97B98;">Exploring digital products from the user's perspective.\</span>
+\</p>
